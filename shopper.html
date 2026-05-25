@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopper – Discover Our Latest Products</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="shortcut icon" href="./img/green-shopping-cart-in-3d-style-with-transparent-background-for-e-commerce-applications-png-removebg-preview.pngz" type="image/x-icon">
+  <link rel="stylesheet" href="./css/shopper.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <a href="#" class="navbar__logo">S<span>ho</span>pper</a>
+
+    <div class="navbar__search">
+      <input type="text" placeholder="Search Items…" />
+      <button aria-label="Search">
+        <svg viewBox="0 0 24 24">
+          <path d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z"
+            style="stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="shoping_bask">
+      <div class="shoping_bask_navbar">
+        You shoping bask is not full
+      </div>
+      <p>Invalite!</p>
+    </div>
+
+    <div class="navbar__actions">
+      <button class="navbar__cart" onclick="navbar__cart()">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <span class="cart-text">0 Items Added</span>
+      </button>
+
+      <button class="navbar__login">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+        </svg>
+        <span class="login-text">Login or Sign Up</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== NAV STRIP ========== -->
+  <nav class="nav-strip">
+    <ul>
+      <li><a href="./shopper.html" class="active">Features</a></li>
+      <li><a href="./shopper2.html">Products</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <main class="hero">
+
+    <!-- Left Content -->
+    <div class="hero__content">
+      <div class="hero__badge"><span></span> New Arrival</div>
+
+      <h1 class="hero__title">
+        Discover Our<br>
+        Latest&nbsp; Products
+      </h1>
+
+      <p class="hero__desc">
+        Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product.
+      </p>
+
+      <button class="hero__cta" onclick="hero__cta()">
+        Buy Now
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"
+          stroke-linecap="round">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </button>
+
+      <!-- Reviews -->
+      <div class="hero__reviews">
+        <div class="hero__avatars">
+          <svg width="38" height="38" viewBox="0 0 38 38" xmlns="http://www.w3.org/2000/svg"
+            style="border-radius:50%;border:2.5px solid #fff;margin-left:0;box-shadow:0 2px 8px rgba(0,0,0,.08)">
+            <circle cx="19" cy="19" r="19" fill="#6EE7B7" />
+            <circle cx="19" cy="15" r="6" fill="#059669" />
+            <ellipse cx="19" cy="30" rx="10" ry="7" fill="#059669" />
+          </svg>
+          <svg width="38" height="38" viewBox="0 0 38 38" xmlns="http://www.w3.org/2000/svg"
+            style="border-radius:50%;border:2.5px solid #fff;margin-left:-10px;box-shadow:0 2px 8px rgba(0,0,0,.08)">
+            <circle cx="19" cy="19" r="19" fill="#FDE68A" />
+            <circle cx="19" cy="15" r="6" fill="#D97706" />
+            <ellipse cx="19" cy="30" rx="10" ry="7" fill="#D97706" />
+          </svg>
+          <svg width="38" height="38" viewBox="0 0 38 38" xmlns="http://www.w3.org/2000/svg"
+            style="border-radius:50%;border:2.5px solid #fff;margin-left:-10px;box-shadow:0 2px 8px rgba(0,0,0,.08)">
+            <circle cx="19" cy="19" r="19" fill="#BFDBFE" />
+            <circle cx="19" cy="15" r="6" fill="#2563EB" />
+            <ellipse cx="19" cy="30" rx="10" ry="7" fill="#2563EB" />
+          </svg>
+        </div>
+        <div class="hero__review-text">
+          <strong>15k Well Reviews</strong>
+          <span>⭐⭐⭐⭐⭐ from happy customers</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Visual -->
+    <div class="hero__visual">
+      <div class="hero__spark hero__spark--tl">✦</div>
+      <div class="hero__spark hero__spark--br">✦</div>
+      <span class="hero__label">Red Beats Ml9c2zm/a</span>
+
+      <div class="hero__product-card">
+        <img src="./img/image 6.png" alt="">
+        <div class="hero__price-tag">$50</div>
+      </div>
+
+      <div class="hero__play">
+        <div class="hero__play-btn">
+          <button onclick="hero_play_btn()" class="hero_play-btn">></button>
+        </div>
+        <span>Play Video</span>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ========== ARTICLE ========== -->
+  <article class="article-section">
+    <div class="article-inner">
+      <div class="article-left">
+        <h1 class="article-title">Apple wireless Airpod</h1>
+        <div class="ar_img_3"></div>
+        <div class="ar_img_3-price">Price: <strong>$45.99</strong></div>
+      </div>
+      <div class="article-right">
+        <h3 class="ar_text_h3">Our Featured Products</h3>
+        <h5>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magnam laboriosam, iusto saepe aspernatur soluta
+          sequi, molestiae tempora corporis ipsa quasi nemo ut. Omnis corrupti temporibus optio accusantium dignissimos
+          iste ab.</h5>
+        <div class="ar-btns">
+          <button class="ar_btn1">Add cart</button>
+          <button class="ar_btn2">View more</button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ========== SECTION ========== -->
+  <section class="products-section">
+
+    <!-- Box 1 -->
+    <div class="products-box">
+      <div class="sec_box1_nav">
+        <h1>Top Sellers</h1>
+        <div class="sec_nav_btns">
+          <button>Top picks</button>
+          <button class="sec_btn-outline">Watches</button>
+        </div>
+      </div>
+      <div class="sec_box1_footer">
+        <div class="product-card">
+          <div class="product-img img_icon_sec1">
+            <img src="./img/image 12.png" alt="Boat Rockerz 333">
+          </div>
+          <div class="product-info">
+            <h4>Boat Rockerz 333</h4>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>$20</h4>
+          </div>
+          <button class="sec_btn_frg">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img img_icon_sec2">
+            <img src="./img/image 13.png" alt="Boat kerz 234">
+          </div>
+          <div class="product-info">
+            <h4>Boat kerz 234</h4>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>$40</h4>
+          </div>
+          <button class="sec_btn_frg">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img img_icon_sec3">
+            <img src="./img/image 14.png" alt="Boat Rockerz 323">
+          </div>
+          <div class="product-info">
+            <h4>Boat Rockerz 323</h4>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>$30</h4>
+          </div>
+          <button class="sec_btn_frg">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="products-box">
+      <div class="sec_box1_nav">
+        <h1>Top Sellers</h1>
+        <div class="sec_nav_btns">
+          <button>Top picks</button>
+          <button class="sec_btn-outline">Watches</button>
+        </div>
+      </div>
+      <div class="sec_box1_footer">
+        <div class="product-card">
+          <div class="product-img img_icon_sec1">
+            <img src="./img/image 15.png" alt="Boat Rockerz 333">
+          </div>
+          <div class="product-info">
+            <h4>Boat Rockerz 333</h4>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>$20</h4>
+          </div>
+          <button class="sec_btn_frg">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img img_icon_sec2">
+            <img src="./img/image 13.png" alt="Boat kerz 234">
+          </div>
+          <div class="product-info">
+            <h4>Boat kerz 234</h4>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>$40</h4>
+          </div>
+          <button class="sec_btn_frg">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img img_icon_sec3">
+            <img src="./img/image 16.png" alt="Boat Rockerz 323">
+          </div>
+          <div class="product-info">
+            <h4>Boat Rockerz 323</h4>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>$30</h4>
+          </div>
+          <button class="sec_btn_frg">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="product-showcase">
+          <!-- Left products image -->
+          <div class="product-image left-product">
+            <img src="./img/image 17.png" alt="Airdrop 500 Anc - Left View">
+          </div>
+          <!-- Right products image -->
+          <div class="product-image right-product">
+            <img src="./img/Mask group.png" alt="Airdrop 500 Anc - Right View">
+          </div>
+        </div>
+
+        <!-- Navigation arrows -->
+        <button class="carousel-arrow prev-arrow" aria-label="Previous">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M15 19l-7-7 7-7" />
+          </svg>
+        </button>
+        <button class="carousel-arrow next-arrow" aria-label="Next">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="hero-right">
+        <h1 class="product-title">Airdrop 500 Anc</h1>
+
+        <p class="product-description">
+          Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a product...
+          <a href="#" class="read-more">Read More</a>
+        </p>
+
+        <div class="price-section">
+          <span class="price-label">Price :</span>
+          <span class="price-value">$45.99</span>
+        </div>
+
+        <!-- Color selector -->
+        <div class="color-selector">
+          <button class="color-btn color-black" title="Black" aria-label="Select Black"></button>
+          <button class="color-btn color-yellow" title="Yellow" aria-label="Select Yellow"></button>
+          <button class="color-btn color-blue" title="Blue" aria-label="Select Blue"></button>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="cta-buttons">
+          <button class="btn btn-primary">Add to cart</button>
+          <button class="btn btn-secondary">Explore More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section">
+    <div class="cta-content">
+      <p class="cta-text">Ready to get started?</p>
+      <button class="btn btn-primary">Get started</button>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-wrapper">
+      <!-- Footer Left -->
+      <div class="footer-left">
+        <h3>Subscribe to our<br>Website</h3>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email address" required>
+          <button type="submit" class="btn-submit">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- Footer Middle -->
+      <div class="footer-middle">
+        <div class="footer-column">
+          <h4 class="footer-heading">Services</h4>
+          <ul>
+            <li><a href="#">Email Marketing</a></li>
+            <li><a href="#">Campaigns</a></li>
+            <li><a href="#">Branding</a></li>
+            <li><a href="#">Offline</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">About</h4>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Benefits</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">Help</h4>
+          <ul>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Right -->
+      <div class="footer-right">
+        <div class="social-icons">
+          <a href="https://www.facebook.com/" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a6 6 0 00-6 6v3H7v4h2v8h4v-8h3l1-4h-4V8a1 1 0 011-1h3z" />
+            </svg>
+          </a>
+          <a href="https://x.com/i/flow/login?utm_source=Votebeat&utm_campaign=fcbebadd47-EMAIL_CAMPAIGN_2021_06_18_04_57_COPY_01&utm_medium=email&utm_term=0_d2e6ae1125-fcbebadd47-1296817914"
+            class="social-link" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7z" />
+            </svg>
+          </a>
+          <a href="   https://www.instagram.com/mirabror_310/" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor"
+                stroke-width="2" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor"
+                stroke-width="2" />
+              <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </footer>
+
+
+</body>
+<script src="./js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</html>
